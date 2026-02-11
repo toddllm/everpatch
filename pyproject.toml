@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "everpatch"
+version = "0.1.0"
+description = "Standalone patch queue engine for applying structural patches across evolving repos."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+everpatch = "everpatch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["everpatch*"]

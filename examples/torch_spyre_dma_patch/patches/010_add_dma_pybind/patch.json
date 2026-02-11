@@ -1,0 +1,12 @@
+{
+  "id": "010_add_dma_pybind",
+  "name": "Add DMA helpers and pybind exports",
+  "entrypoint": "patch.py",
+  "verify": "verify.sh",
+  "config": {
+    "module_candidates": [
+      "torch_spyre/csrc/module.cpp"
+    ],
+    "module_grep": "PYBIND11_MODULE(_C, m)"
+  }
+}
